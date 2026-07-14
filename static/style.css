@@ -1,0 +1,97 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    background: linear-gradient(135deg,#b8f2b6,#d7f8d4);
+
+    font-family:'Segoe UI',sans-serif;
+
+    min-height:100vh;
+
+}
+
+.container{
+
+    max-width:900px;
+
+    margin-top:40px;
+
+    margin-bottom:40px;
+
+}
+
+.card{
+
+    border:none;
+
+    border-radius:20px;
+
+    background:white;
+
+}
+
+h1{
+
+    font-weight:700;
+
+}
+
+.form-label{
+
+    font-weight:600;
+
+}
+
+.form-control{
+
+    border-radius:10px;
+
+    padding:10px;
+
+}
+
+.form-control:focus{
+
+    border-color:#28a745;
+
+    box-shadow:0 0 8px rgba(40,167,69,0.3);
+
+}
+
+.btn{
+
+    border-radius:10px;
+
+    font-weight:bold;
+
+}
+
+.btn:hover{
+
+    transform:scale(1.05);
+
+    transition:.3s;
+
+}
+
+.result-card{
+
+    margin-top:100px;
+
+}
+
+.footer{
+
+    margin-top:20px;
+
+    text-align:center;
+
+    color:#444;
+
+    font-size:15px;
+
+}

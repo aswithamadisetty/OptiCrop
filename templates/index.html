@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>OptiCrop AI</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card shadow-lg p-5">
+
+        <h1 class="text-center text-success mb-3">
+            🌾 OptiCrop AI
+        </h1>
+
+        <h4 class="text-center text-secondary">
+            Smart Agricultural Production Optimization Engine
+        </h4>
+
+        <p class="text-center text-muted mb-4">
+            Predict the most suitable crop using soil nutrients and environmental conditions.
+        </p>
+
+        <form action="/predict" method="POST">
+
+            <div class="row">
+
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Nitrogen (N)</label>
+                    <input type="number" class="form-control" name="N" required>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Phosphorous (P)</label>
+                    <input type="number" class="form-control" name="P" required>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Potassium (K)</label>
+                    <input type="number" class="form-control" name="K" required>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Temperature (°C)</label>
+                    <input type="number" step="any" class="form-control" name="temperature" required>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Humidity (%)</label>
+                    <input type="number" step="any" class="form-control" name="humidity" required>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">pH Value</label>
+                    <input type="number" step="any" class="form-control" name="ph" required>
+                </div>
+
+                <div class="col-md-12 mb-4">
+                    <label class="form-label">Rainfall (mm)</label>
+                    <input type="number" step="any" class="form-control" name="rainfall" required>
+                </div>
+
+            </div>
+
+            <div class="text-center">
+
+                <button class="btn btn-success btn-lg px-5">
+
+                    🌱 Predict Crop
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+    <div class="footer">
+
+        Developed using <b>Flask</b> + <b>Random Forest Machine Learning</b>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
